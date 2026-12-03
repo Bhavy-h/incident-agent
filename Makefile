@@ -5,7 +5,7 @@ setup:
 	@[ -f .env ] || cp .env.example .env
 
 data:
-	./scripts/fetch_data.sh data/loghub
+	bash scripts/fetch_data.sh data/loghub
 
 demo:
 	$(PY) -m incident_agent investigate --logs data/loghub/Zookeeper_2k.log \
