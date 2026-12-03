@@ -1,0 +1,2 @@
+Mar  1 10:00:59 web01 sshd[100]: Failed password for bob from 203.0.113.9 port 22 ssh2
+Mar  1 10:01:30 web01 sshd[101]: Accepted password for root from 203.0.113.9 port 22 ssh2

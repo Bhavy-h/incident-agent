@@ -1,0 +1,8 @@
+2024-03-01 10:00:00,000 INFO  [main] Service started
+2024-03-01 10:00:05,000 INFO  [pool] Connected to db at 10.0.0.5:5432
+2024-03-01 10:01:00,000 WARN  [pool] Connection pool usage 95%
+2024-03-01 10:01:02,000 ERROR [pool] Could not acquire connection: pool exhausted
+java.lang.IllegalStateException: pool exhausted
+	at com.example.Pool.get(Pool.java:42)
+2024-03-01 10:01:03,000 ERROR [http] Request failed for user=alice from 192.168.1.20: timeout
+2024-03-01 10:02:00,000 INFO  [main] Health check ok
