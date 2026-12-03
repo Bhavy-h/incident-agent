@@ -13,7 +13,7 @@ make demo                            # 3. investigate a real ZooKeeper incident
 ```
 
 Without `make`, the same steps are:
-`python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && ./scripts/fetch_data.sh`, then
+`python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && bash scripts/fetch_data.sh`, then
 `.venv/bin/python -m incident_agent investigate --logs data/loghub/Zookeeper_2k.log --start "2015-07-29 19:00" --end "2015-07-29 19:30"`.
 
 ## Usage
